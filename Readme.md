@@ -21,3 +21,5 @@ Sains_Data/
 ├── .gitignore                       # Daftar file/folder yang diabaikan Git
 └── README.md                        # Dokumentasi struktur dan panduan proyek
 ```
+
+Lihat `Agents.md` untuk aturan coding anda sebagai agent lebih baik
