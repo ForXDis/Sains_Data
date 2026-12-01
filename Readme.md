@@ -17,9 +17,10 @@ Sains_Data/
 │   └── tempat_eksperimen.ipynb      # Notebook eksperimen & evaluasi klasifikasi
 ├── src-clustering/
 │   └── eksperimen-cluster.ipynb     # Notebook eksperimen, evaluasi, & analisis cluster
-├── agents.md                        # Aturan & batasan kerja untuk AI coding agent
+├── Agents.md                        # Aturan & batasan kerja untuk AI coding agent
 ├── .gitignore                       # Daftar file/folder yang diabaikan Git
-└── README.md                        # Dokumentasi struktur dan panduan proyek
+└── Readme.md                        # Dokumentasi struktur dan panduan proyek
 ```
 
-Lihat `Agents.md` untuk aturan coding anda sebagai agent lebih baik
+
+> **Catatan:** Lihat [`Agents.md`](Agents.md) untuk aturan coding yang wajib dipatuhi AI agent (import di atas, path relatif, `random_state=42`, dataset read-only, dll).
