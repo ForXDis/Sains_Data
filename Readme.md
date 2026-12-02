@@ -14,7 +14,7 @@ Sains_Data/
 ├── dataset/
 │   └── youtube_educational_content.csv  # Dataset utama
 ├── src-klasifikasi/
-│   └── tempat_eksperimen.ipynb      # Notebook eksperimen & evaluasi klasifikasi
+│   └── eksperimen-klasifikasi.ipynb      # Notebook eksperimen & evaluasi klasifikasi
 ├── src-clustering/
 │   └── eksperimen-cluster.ipynb     # Notebook eksperimen, evaluasi, & analisis cluster
 ├── Agents.md                        # Aturan & batasan kerja untuk AI coding agent

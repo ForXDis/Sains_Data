@@ -10,3 +10,6 @@ Dokumen ini berisi aturan agent dalam coding, untuk struktur folder projek lihat
 6. **Sertakan Penjelasan Markdown:** Setiap menambahkan tahap penting (preprocessing, modeling, evaluasi), tambahkan cell Markdown singkat yang menjelaskan tujuan dan interpretasi hasilnya.
 7. **Edit Secara Terarah:** Jangan menghapus atau menimpa cell yang sudah dibuat sebelumnya tanpa izin. Cukup modifikasi atau tambahkan cell sesuai tugas yang sedang diminta.
 8. **Izin Sebelum Install Library:** Gunakan library yang sudah ada di `.venv`. Jika butuh menginstal package baru, konfirmasi ke user terlebih dahulu sebelum menjalankan `pip install`.
+9. **Kerapian Output & Grafik:** Jangan mencetak seluruh DataFrame (gunakan .describe(), .info(), .head() atau ringkasan agregat). Setiap visualisasi wajib memiliki judul, label sumbu X/Y yang jelas.
+10. **Branch**: Jangan buat branch mandiri, itu tugas developer.
+11. **Commit & Push**: Jangan commit push sendiri, itu tugas developer.
